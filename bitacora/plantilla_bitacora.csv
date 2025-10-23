@@ -1,0 +1,2 @@
+fecha,alumno,modulo,descripcion_error,causa,solucion,resultado,notas
+2025-10-21,Nombre Apellido,Clase 01,ModuleNotFoundError: No module named 'requests',Dependencia no instalada,"pip install -r requirements.txt",Solucionado,""
